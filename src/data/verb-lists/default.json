@@ -618,12 +618,6 @@
     "type": "godan"
   },
   {
-    "dictionary": "衛生する",
-    "reading": "えいせいする",
-    "meaning": "to practice hygiene",
-    "type": "irregular"
-  },
-  {
     "dictionary": "炎上する",
     "reading": "えんじょうする",
     "meaning": "to burn down",
@@ -1136,14 +1130,14 @@
   {
     "dictionary": "脱ぐ",
     "reading": "ぬぐ",
-    "meaning": "to take off",
+    "meaning": "to take off; to remove",
     "type": "godan"
   },
   {
     "dictionary": "貯める",
     "reading": "ためる",
-    "meaning": "to save",
-    "type": "godan"
+    "meaning": "to store; to save",
+    "type": "ichidan"
   },
   {
     "dictionary": "稼ぐ",
@@ -1154,31 +1148,403 @@
   {
     "dictionary": "増やす",
     "reading": "ふやす",
-    "meaning": "to earn",
+    "meaning": "to increase",
     "type": "godan"
   },
   {
     "dictionary": "戦う",
     "reading": "たたかう",
-    "meaning": "to earn",
+    "meaning": "to fight",
     "type": "godan"
   },
   {
     "dictionary": "満たす",
     "reading": "みたす",
-    "meaning": "to earn",
+    "meaning": "to fill; to be satisfied",
     "type": "godan"
   },
   {
-    "dictionary": "下しする",
-    "reading": "くだしする",
-    "meaning": "to earn",
+    "dictionary": "下す",
+    "reading": "くだす",
+    "meaning": "to decide",
+    "type": "godan"
+  },
+  {
+    "dictionary": "苦しむ",
+    "reading": "くるしむ",
+    "meaning": "to suffer; to be in pain",
     "type": "godan"
   },
   {
     "dictionary": "動く",
     "reading": "うごく",
-    "meaning": "to earn",
+    "meaning": "to move",
     "type": "godan"
-  }
+  }, 
+  {
+    "dictionary": "空く",
+    "reading": "すく",
+    "meaning": "to be empty",
+    "type": "godan"
+  },
+  
+    "dictionary": "塗る",
+    "reading": "ぬる",
+    "meaning": "to paint",
+    "type": "godan"
+  },
+  {
+    "dictionary": "気取る",
+    "reading": "きどる",
+    "meaning": "to be careful; to be cautious",
+    "type": "godan"
+  },
+  {
+    "dictionary": "報う",
+    "reading": "むくう",
+    "meaning": "to reward; to repay",
+    "type": "godan"
+  },
+  {
+    "dictionary": "遅れる",
+    "reading": "おくれる",
+    "meaning": "to be late",
+    "type": "ichidan"
+  },
+  {
+    "dictionary": "生まれる",
+    "reading": "うまれる",
+    "meaning": "to be born",
+    "type": "ichidan"
+  },
+  {
+    "dictionary": "励ます",
+    "reading": "はげます",
+    "meaning": "to encourage; to motivate",
+    "type": "godan"
+  },
+  {
+    "dictionary": "言い淀む",
+    "reading": "いいよどむ",
+    "meaning": "hesitate to speak",
+    "type": "godan"
+  },
+  {
+    "dictionary": "重んじる",
+    "reading": "おもんじる",
+    "meaning": "to value; to respect",
+    "type": "ichidan"
+  },
+  {
+    "dictionary": "招く",
+    "reading": "まねく",
+    "meaning": "to invite; to call",
+    "type": "godan"
+  },
+  {
+    "dictionary": "与える",
+    "reading": "あたえる",
+    "meaning": "to give; to provide",
+    "type": "ichidan"
+  },
+  {
+    "dictionary": "犯す",
+    "reading": "おかす",
+    "meaning": "to offend; to offend",
+    "type": "godan"
+  },
+  {
+    "dictionary": "捕まる",
+    "reading": "つかまる",
+    "meaning": "to catch; to be caught",
+    "type": "godan"
+  },
+  {
+    "dictionary": "慰める",
+    "reading": "なぐさめる",
+    "meaning": "to comfort; to console",
+    "type": "ichidan"
+  },
+  {
+    "dictionary": "悲しむ",
+    "reading": "かなしむ",
+    "meaning": "to be sad",
+    "type": "godan"
+  },
+  {
+    "dictionary": "支える",
+    "reading": "ささえる",
+    "meaning": "to support; to sustain",
+    "type": "ichidan"
+  },
+  {
+    "dictionary": "癒す",
+    "reading": "いやす",
+    "meaning": "to heal; to cure",
+    "type": "godan"
+  },
+  {
+    "dictionary": "近づく",
+    "reading": "ちかづく",
+    "meaning": "to approach; to get close",
+    "type": "godan"
+  },
+  {
+    "dictionary": "近づく",
+    "reading": "ちかづく",
+    "meaning": "to approach; to get close",
+    "type": "godan"
+  },
+  {
+    "dictionary": "近づく",
+    "reading": "ちかづく",
+    "meaning": "to approach; to get close",
+    "type": "godan"
+  },
+  {
+    "dictionary": "溜まる",
+    "reading": "たまる",
+    "meaning": "to accumulate",
+    "type": "godan"
+  },
+  {
+    "dictionary": "詰まる",
+    "reading": "つまる",
+    "meaning": "to accumulate",
+    "type": "godan"
+  },
+  {
+    "dictionary": "習う",
+    "reading": "ならう",
+    "meaning": "to learn",
+    "type": "godan"
+  },
+  {
+    "dictionary": "防ぐ",
+    "reading": "ふせぐ",
+    "meaning": "to prevent",
+    "type": "godan"
+  },
+  {
+    "dictionary": "遡る",
+    "reading": "さかのぼる",
+    "meaning": "to trace back; to trace",
+    "type": "godan"
+  },
+  {
+    "dictionary": "悟る",
+    "reading": "さとる",
+    "meaning": "to become aware",
+    "type": "godan"
+  },
+  {
+    "dictionary": "和らげる",
+    "reading": "やわらげる",
+    "meaning": "to ease; to calm",
+    "type": "ichidan"
+  },
+  {
+    "dictionary": "緩和する",
+    "reading": "かんわする",
+    "meaning": "to mitigate",
+    "type": "irregular"
+  },
+  {
+    "dictionary": "軽減する",
+    "reading": "けいげんする",
+    "meaning": "to reduce; to lighten",
+    "type": "irregular"
+  },
+  {
+    "dictionary": "鎮める",
+    "reading": "しずめる",
+    "meaning": "to calm; to soothe",
+    "type": "ichidan"
+  },
+  {
+    "dictionary": "緩める",
+    "reading": "ゆるめる",
+    "meaning": "to ease; to relax",
+    "type": "ichidan"
+  },
+  {
+    "dictionary": "断ち切る",
+    "reading": "たちきる",
+    "meaning": "to give up; to abandon",
+    "type": "godan"
+  },
+  {
+    "dictionary": "逆らう",
+    "reading": "さからう",
+    "meaning": "to go against; to defy",
+    "type": "godan"
+  },
+  {
+    "dictionary": "背く",
+    "reading": "そむく",
+    "meaning": "to betray",
+    "type": "godan"
+  },
+  {
+    "dictionary": "指摘する",
+    "reading": "してきする",
+    "meaning": "to criticize",
+    "type": "irregular"
+  },
+  {
+    "dictionary": "敵に回す",
+    "reading": "てきにまわす",
+    "meaning": "to make an enemy of",
+    "type": "godan"
+  },
+  {
+    "dictionary": "異なる",
+    "reading": "ことなる",
+    "meaning": "to be different",
+    "type": "godan"
+  },
+  {
+    "dictionary": "傷つく",
+    "reading": "きずつく",
+    "meaning": "to be hurt",
+    "type": "godan"
+  },
+  {
+    "dictionary": "黙る",
+    "reading": "だまる",
+    "meaning": "to be silent",
+    "type": "godan"
+  },
+  {
+    "dictionary": "口を閉ざす",
+    "reading": "くちをとざす",
+    "meaning": "to shut one's mouth",
+    "type": "godan"
+  },
+  {
+    "dictionary": "立ち去る",
+    "reading": "たちさる",
+    "meaning": "to leave",
+    "type": "godan"
+  },
+  {
+    "dictionary": "怪我する",
+    "reading": "けがする",
+    "meaning": "",
+    "type": ""
+  },
+  {
+    "dictionary": "痛む",
+    "reading": "いたむ",
+    "meaning": "",
+    "type": ""
+  },
+  {
+    "dictionary": "癒える",
+    "reading": "いえる",
+    "meaning": "",
+    "type": ""
+  },
+  {
+    "dictionary": "元気づける",
+    "reading": "元気づける",
+    "meaning": "",
+    "type": ""
+  },
+  {
+    "dictionary": "慰める",
+    "reading": "なぐさめる",
+    "meaning": "",
+    "type": ""
+  },
+  {
+    "dictionary": "触れる",
+    "reading": "ふれる",
+    "meaning": "",
+    "type": ""
+  },
+  {
+    "dictionary": "囁く",
+    "reading": "ささやく",
+    "meaning": "",
+    "type": ""
+  },
+  {
+    "dictionary": "鳴る",
+    "reading": "なる",
+    "meaning": "",
+    "type": ""
+  },
+  {
+    "dictionary": "立つ",
+    "reading": "たつ",
+    "meaning": "",
+    "type": ""
+  },
+  {
+    "dictionary": "下す",
+    "reading": "くだす",
+    "meaning": "",
+    "type": ""
+  },
+  {
+    "dictionary": "隠す",
+    "reading": "かくす",
+    "meaning": "",
+    "type": ""
+  },
+  {
+    "dictionary": "仕舞い込む",
+    "reading": "しまいこむ",
+    "meaning": "",
+    "type": ""
+  },
+  {
+    "dictionary": "片付ける",
+    "reading": "かたづける",
+    "meaning": "",
+    "type": ""
+  },
+  {
+    "dictionary": "幻覚を見る",
+    "reading": "げんかくをみる",
+    "meaning": "",
+    "type": ""
+  },
+  {
+    "dictionary": "夢を見る",
+    "reading": "ゆめをみる",
+    "meaning": "",
+    "type": ""
+  },
+  {
+    "dictionary": "現れる",
+    "reading": "あらわれる",
+    "meaning": "",
+    "type": ""
+  },
+  {
+    "dictionary": "貫く",
+    "reading": "つらぬく",
+    "meaning": "",
+    "type": ""
+  },
+  {
+    "dictionary": "絶句する",
+    "reading": "ぜっくする",
+    "meaning": "",
+    "type": ""
+  },
+  {
+    "dictionary": "",
+    "reading": "",
+    "meaning": "",
+    "type": ""
+  },
+
 ]
+
+撮影させてもらう
+てぬぐり
+ようとする
+恐れて
